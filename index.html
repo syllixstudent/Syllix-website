@@ -120,7 +120,6 @@ body{margin:0}/* only affects this embed's own frame */
  var root=document.getElementById("sxHome");
  root.querySelectorAll("[data-link]").forEach(function(a){
   var k=a.getAttribute("data-link"),u=L[k];
-  if(k==="privacy"&&!/^https?:\/\//.test(u))u=L.home;
   a.href=u;
   if(k==="apk"){a.target="_blank";a.rel="noopener"}else{a.target="_top"}
  });
